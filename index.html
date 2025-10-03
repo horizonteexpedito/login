@@ -1,36 +1,37 @@
-<!DOCTYPE html> 
- <html lang="pt-BR"> 
- <head> 
-  <meta charset="UTF-8"> 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-  <title>Login e Registro</title> 
-  <link rel="stylesheet" href="style.css"> 
- </head> 
- <body> 
-  <div class="container"> 
-   <div class="form-container" id="login-form"> 
-    <form action="#" onsubmit="redirectToRp(event)"> 
-     <h1>Login</h1> 
-     <input type="email" placeholder="Email" required> 
-     <input type="password" placeholder="Senha" required> 
-     <a href="#">Esqueceu sua senha?</a> 
-     <button type="submit">Entrar</button> 
-     <span>Ainda não tem conta? <a href="#" onclick="toggleForms()">Registre-se</a></span> 
-    </form> 
-   </div> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container" id="login-form">
+            <form action="#" onsubmit="redirectToRp(event)">
+                <h1>Login</h1>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <a href="#">Forgot your password?</a>
+                <button type="submit">Sign In</button>
+                <span>Don't have an account yet? <a href="#" onclick="toggleForms()">Sign Up</a></span>
+            </form>
+        </div>
 
-   <div class="form-container" id="register-form" style="display: none;"> 
-    <form action="#" onsubmit="redirectToRp(event)"> 
-     <h1>Criar Conta</h1> 
-     <input type="text" placeholder="Nome" required> 
-     <input type="email" placeholder="Email" required> 
-     <input type="password" placeholder="Senha" required> 
-     <button type="submit">Registrar</button> 
-     <span>Já tem uma conta? <a href="#" onclick="toggleForms()">Login</a></span> 
-    </form> 
-   </div> 
-  </div> 
+        <div class="form-container" id="register-form" style="display: none;">
+            <form action="#" onsubmit="redirectToRp(event)">
+                <h1>Create Account</h1>
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Sign Up</button>
+                <span>Already have an account? <a href="#" onclick="toggleForms()">Sign In</a></span>
+            </form>
+        </div>
+    </div>
 
-  <script src="script.js"></script> 
- </body> 
- </html>
+    <script src="script.js"></script>
+</body>
+
+</html>
